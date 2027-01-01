@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radar DJ — Organização Pessoal de Playlists no YouTube</title>
+  <meta name="description" content="Radar DJ é uma ferramenta pessoal para organizar playlists de lançamentos musicais diretamente na conta do YouTube do proprietário.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8f9fa;
+      --card: #ffffff;
+      --text: #16181d;
+      --muted: #525866;
+      --border: #e3e6ec;
+      --accent: #c92a2a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111317;
+        --card: #181b21;
+        --text: #f1f3f5;
+        --muted: #a6adbb;
+        --border: #2a2f3a;
+        --accent: #ff6b6b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.25rem;
+    }
+    h1 {
+      margin: 0 0 0.5rem;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0 0 1.75rem;
+      font-size: 1.05rem;
+    }
+    h2 {
+      font-size: 1.15rem;
+      margin: 1.75rem 0 0.5rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.5rem 0 1rem;
+    }
+    li { margin-bottom: 0.4rem; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Radar DJ</h1>
+    <p class="subtitle">Ferramenta pessoal para pesquisa de lançamentos musicais e organização automática de playlists no YouTube.</p>
+
+    <h2>O que o aplicativo faz</h2>
+    <p>O <strong>Radar DJ</strong> é uma automação de uso estritamente pessoal que utiliza a API oficial do YouTube Data v3 para criar e atualizar playlists não listadas na própria conta do usuário, separadas por gênero musical e período.</p>
+
+    <h2>Funcionalidades principais</h2>
+    <ul>
+      <li>Criação e organização de playlists por gênero musical na conta YouTube autorizada.</li>
+      <li>Adição de faixas oficiais evitando vídeos duplicados nas playlists existentes.</li>
+      <li>Uso exclusivamente pessoal pelo proprietário da conta, sem compartilhamento de dados com terceiros.</li>
+    </ul>
+
+    <h2>Privacidade e controle de acesso</h2>
+    <p>Saiba exatamente como os dados da conta Google são tratados consultando nossa <a href="./privacidade.html">Política de Privacidade</a>.</p>
+
+    <footer>
+      <span>Contato de suporte: <a href="mailto:britodaniel797@gmail.com">britodaniel797@gmail.com</a></span>
+      <a href="./privacidade.html">Política de Privacidade</a>
+    </footer>
+  </main>
+</body>
+</html>
